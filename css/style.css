@@ -26,6 +26,12 @@ header {
   align-items: center;
 }
 
+.logo-texto {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
 nav ul {
   list-style: none;
   display: flex;
