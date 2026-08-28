@@ -88,6 +88,18 @@ main {
   align-items: center;
 }
 
+.main-img img {
+  max-height: 420px;
+  border-radius: 8px;
+}
+
+.card-img img {
+  width: 220px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
 .secao-cards {
   background-color: var(--primary-color);
   padding: var(--espacamento);
