@@ -2,11 +2,11 @@
 
 
 :root {
-  --primary-color: #ffc500;
-  --secondary-color: #eaae00;
-  --third-color: #00c0cc;
-  --third-color-hover: #02acb8;
-  --dark-color: #302f2f;
+  --primary-color: #2b2d42;
+  --secondary-color: #1f2135;
+  --third-color: #e63946;
+  --third-color-hover: #ff6b76;
+  --dark-color: #14152b;
   --espacamento: 10px 50px 10px 50px;
 }
 
